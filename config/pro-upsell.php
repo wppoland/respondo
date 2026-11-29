@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'FAQ search, helpful voting, categories and AI FAQ drafting are available in the 0.4.0 release.',
-        'pl' => 'Wyszukiwarka FAQ, głosowanie, kategorie i szkicowanie AI są dostępne w wydaniu 0.4.0.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'FAQ search', 'desc' => 'A search box that filters questions and answers on the product page as the shopper types.'],
