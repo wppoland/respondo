@@ -4,7 +4,7 @@ Tags: woocommerce, faq, product faq, accordion
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.3
+Stable tag: 1.1.10
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -29,14 +29,14 @@ and the styling follows the visitor's light or dark colour scheme. The enhanceme
 script is required to open a panel; the answer text is present in the page source
 but not reachable to a visitor with JavaScript disabled.
 
-Source code and bug reports live on GitHub: [github.com/wppoland/plogins-answers](https://github.com/wppoland/plogins-answers)
+Source code and bug reports live on GitHub: [github.com/wppoland/respondo](https://github.com/wppoland/respondo)
 
 = Documentation and links =
 
-* **Documentation**: [plogins.com/plogins-answers/docs/](https://plogins.com/plogins-answers/docs/)
-* **Plugin page**: [plogins.com/plogins-answers/](https://plogins.com/plogins-answers/)
-* **Source code**: [github.com/wppoland/plogins-answers](https://github.com/wppoland/plogins-answers)
-* **Bug reports and feature requests**: [github.com/wppoland/plogins-answers/issues](https://github.com/wppoland/plogins-answers/issues)
+* **Documentation**: [plogins.com/respondo/docs/](https://plogins.com/respondo/docs/)
+* **Plugin page**: [plogins.com/respondo/](https://plogins.com/respondo/)
+* **Source code**: [github.com/wppoland/respondo](https://github.com/wppoland/respondo)
+* **Bug reports and feature requests**: [github.com/wppoland/respondo/issues](https://github.com/wppoland/respondo/issues)
 
 
 = Features =
@@ -49,6 +49,31 @@ Source code and bug reports live on GitHub: [github.com/wppoland/plogins-answers
 * Front-end assets load only on product pages that actually have FAQs.
 * Translation ready (POT included), and removes its options on uninstall.
 * Declares HPOS and cart/checkout blocks compatibility.
+
+== Respondo Pro ==
+
+Respondo Pro is a separate paid plugin that extends Respondo.
+
+Included in Respondo:
+
+* Per-product FAQs
+* Accessible accordion
+* Editable tab label
+* Safe answers
+* Lightweight loading
+
+Respondo Pro adds:
+
+* FAQ search
+* Helpful voting
+* FAQ categories
+* AI FAQ drafting
+
+The free edition is not a trial and its features stay available without a time limit.
+
+* **Respondo Pro** - [plogins.com/respondo-pro/](https://plogins.com/respondo-pro/)
+* **Compare editions and pricing** - [plogins.com/respondo-pro/pricing/](https://plogins.com/respondo-pro/pricing/)
+* **PRO documentation** - [plogins.com/respondo-pro/docs/](https://plogins.com/respondo-pro/docs/)
 
 == Installation ==
 
@@ -87,9 +112,9 @@ Yes. This plugin is compatible with WordPress Multisite. Network activate it or 
 
 == Screenshots ==
 
-1. The FAQ accordion on a product page.
-2. The per-product FAQs tab in the product data panel.
-3. The Respondo settings screen under WooCommerce.
+1. FAQs tab with an accordion of questions on a product page.
+2. Settings under WooCommerce > Respondo: tab title and a preview of the tabs.
+3. Product FAQs on a phone.
 
 == External Services ==
 
@@ -105,6 +130,27 @@ in `answers_db_version`). Nothing is sent off-site, and the plugin sends no emai
 Respondo is fully translatable and ships the `respondo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.10 =
+* Removed an unused field from the PRO notice config that still carried old release wording.
+
+= 1.1.9 =
+* PRO notice on the settings screen: plainer wording and plain quotes in the feature cards.
+
+= 1.1.8 =
+* The Question and Answer fields on the product FAQs tab use the full width again (WooCommerce's label style no longer squeezes them).
+
+= 1.1.7 =
+* Plugins list shows a shortcut to the settings screen.
+
+= 1.1.6 =
+* Fixed: on a product with no FAQs yet, the first question and answer fields in the FAQs tab were greyed out and could not be typed into. They are now editable straight away, with or without JavaScript.
+
+= 1.1.5 =
+* Fixed: deleting the plugin on a multisite network now removes its settings from every site, not only the main one.
+
+= 1.1.4 =
+* Links point at the new plogins.com address and the renamed GitHub repository.
 
 = 1.1.3 =
 * The upgrade notice's "Coming soon" and "Get notified" labels are English source strings for every language; Polish sites used to get their own Polish source text, which translators in other languages then saw untranslated.

@@ -31,9 +31,21 @@ final class Settings implements HasHooks
     public function registerHooks(): void
     {
         add_action('admin_menu', [$this, 'addMenuPage']);
+        add_filter('plugin_action_links_' . plugin_basename(\Answers\PLUGIN_FILE), [$this, 'actionLinks']);
         add_action('admin_init', [$this, 'registerSettings']);
         add_action('admin_enqueue_scripts', [$this, 'enqueueAssets']);
         $this->proUpsell()->registerHooks();
+    }
+
+    /**
+     * @param array<int|string, string> $links
+     * @return array<int|string, string>
+     */
+    public function actionLinks(array $links): array
+    {
+        array_unshift($links, sprintf('<a href="%s">%s</a>', esc_url(admin_url('admin.php?page=' . self::PAGE)), esc_html__('Respondo', 'respondo')));
+
+        return $links;
     }
 
     public function enqueueAssets(string $hook): void
@@ -166,6 +178,34 @@ final class Settings implements HasHooks
                             <li class="answers-preview__tab"><?php esc_html_e('Reviews', 'respondo'); ?></li>
                         </ul>
                     </div>
+                </div>
+
+                <div class="answers-card" style="margin-top:24px;">
+                    <h2><?php esc_html_e('Ecosystem integrations', 'respondo'); ?></h2>
+                    <table class="form-table" role="presentation">
+                        <tbody>
+                            <tr>
+                                <th scope="row"><?php esc_html_e('Tabvera (Product Tabs)', 'respondo'); ?></th>
+                                <td>
+                                    <?php if (class_exists('\\Tabby\\Plugin')) : ?>
+                                        <p class="description" style="color:#007017;font-weight:600;">
+                                            <?php esc_html_e('Tabvera is active. Custom global and per-product tabs are available alongside your FAQs.', 'respondo'); ?>
+                                        </p>
+                                    <?php else : ?>
+                                        <p class="description">
+                                            <?php
+                                            printf(
+                                                /* translators: %s: partner plugin name, linked to its search on the Add Plugins screen. */
+                                                esc_html__('Install %s to add custom tabs with shipping info, materials, and guides alongside your FAQ tab.', 'respondo'),
+                                                '<a href="' . esc_url(admin_url('plugin-install.php?s=' . rawurlencode('Tabvera - Product Tabs for WooCommerce') . '&tab=search&type=term')) . '">' . esc_html('Tabvera - Product Tabs for WooCommerce') . '</a>'
+                                            );
+                                            ?>
+                                        </p>
+                                    <?php endif; ?>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
 
                 <?php submit_button(); ?>
