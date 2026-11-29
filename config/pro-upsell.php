@@ -25,16 +25,16 @@ return [
             'pl' => ['title' => 'Wyszukiwarka FAQ', 'desc' => 'Pole wyszukiwania filtrujące pytania i odpowiedzi na karcie produktu.'],
         ],
         [
-            'en' => ['title' => 'Helpful voting', 'desc' => 'Was this helpful? voting without comments; counts stored per product.'],
-            'pl' => ['title' => 'Głosowanie „czy pomocne”', 'desc' => 'Klienci oceniają odpowiedzi bez komentarzy; liczniki zapisane per produkt.'],
+            'en' => ['title' => 'Helpful voting', 'desc' => '"Was this helpful?" voting without comments; counts stored per product.'],
+            'pl' => ['title' => 'Ocena przydatności', 'desc' => 'Klienci odpowiadają na pytanie "Was this helpful?" bez komentarzy; głosy są zapisywane osobno dla każdego produktu.'],
         ],
         [
-            'en' => ['title' => 'FAQ categories', 'desc' => 'Group questions into categories on the product page (shipped).'],
-            'pl' => ['title' => 'Kategorie FAQ', 'desc' => 'Grupuj pytania w kategorie na karcie produktu (wdrożone).'],
+            'en' => ['title' => 'FAQ categories', 'desc' => 'Group questions into categories on the product page.'],
+            'pl' => ['title' => 'Kategorie FAQ', 'desc' => 'Grupuj pytania w kategorie na karcie produktu.'],
         ],
         [
-            'en' => ['title' => 'AI FAQ drafting', 'desc' => 'Generate draft questions and answers from product context in wp-admin (shipped).'],
-            'pl' => ['title' => 'Szkicowanie AI FAQ', 'desc' => 'Generuj szkice pytań i odpowiedzi z kontekstu produktu w panelu (wdrożone).'],
+            'en' => ['title' => 'AI FAQ drafting', 'desc' => 'Generate draft questions and answers from product context in wp-admin.'],
+            'pl' => ['title' => 'Szkice FAQ z pomocą AI', 'desc' => 'Generuj szkice pytań i odpowiedzi z danych produktu w panelu.'],
         ],
     ],
 ];
