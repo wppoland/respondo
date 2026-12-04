@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Answers - Product FAQs for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/respondo\n"
-"POT-Creation-Date: 2026-10-05T11:15:18+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:32+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -53,11 +53,11 @@ msgstr "Añadir pregunta"
 
 #: src/Admin/FaqRepeater.php:51
 msgid ""
-"Drag is not required, questions render in the order listed. Leave a row blank"
-" to remove it on save. Answers accept basic HTML (links, lists, bold)."
+"Drag is not required, questions render in the order listed. Leave a row "
+"blank to remove it on save. Answers accept basic HTML (links, lists, bold)."
 msgstr ""
-"No hace falta arrastrar, las preguntas se muestran en el orden indicado. Deje"
-" una fila vacía para eliminarla al guardar. Las respuestas aceptan HTML "
+"No hace falta arrastrar, las preguntas se muestran en el orden indicado. "
+"Deje una fila vacía para eliminarla al guardar. Las respuestas aceptan HTML "
 "básico: enlaces, listas y negrita."
 
 #: src/Admin/FaqRepeater.php:72
@@ -155,8 +155,9 @@ msgstr ""
 
 #: src/Admin/Settings.php:103
 msgid ""
-"Add FAQs to a product in its \"FAQs\" data tab. They render as an accessible,"
-" keyboard-friendly accordion in a \"FAQs\" tab on the product page."
+"Add FAQs to a product in its \"FAQs\" data tab. They render as an "
+"accessible, keyboard-friendly accordion in a \"FAQs\" tab on the product "
+"page."
 msgstr ""
 "Añada preguntas frecuentes a un producto en su pestaña de datos «FAQs». Se "
 "mostrarán como un acordeón accesible y compatible con teclado en la pestaña "
@@ -169,8 +170,8 @@ msgstr "Mostrar"
 #: src/Admin/Settings.php:114
 msgid ""
 "Control whether the FAQ tab appears on product pages and what it is called. "
-"With FAQs enabled, any product that has FAQ items gets the tab automatically,"
-" no per-product setup beyond authoring the questions."
+"With FAQs enabled, any product that has FAQ items gets the tab "
+"automatically, no per-product setup beyond authoring the questions."
 msgstr ""
 "Controle si la pestaña de preguntas frecuentes aparece en las páginas de "
 "producto y cómo se llama. Con las FAQs activadas, cualquier producto que "
@@ -188,8 +189,8 @@ msgstr "Mostrar las preguntas frecuentes del producto en la tienda."
 #: src/Admin/Settings.php:131
 msgid "When off, no FAQs render and the FAQ stylesheet is not loaded."
 msgstr ""
-"Cuando está desactivado, no se muestran FAQs y no se carga la hoja de estilos"
-" de FAQ."
+"Cuando está desactivado, no se muestran FAQs y no se carga la hoja de "
+"estilos de FAQ."
 
 #: src/Admin/Settings.php:136
 msgid "Tab title"
@@ -216,6 +217,12 @@ msgstr "Descripción"
 #: src/Admin/Settings.php:166
 msgid "Reviews"
 msgstr "Reseñas"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:270
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"
