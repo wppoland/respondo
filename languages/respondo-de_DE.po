@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Answers - Product FAQs for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/respondo\n"
-"POT-Creation-Date: 2026-10-05T11:15:18+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:32+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -53,8 +53,8 @@ msgstr "Frage hinzufügen"
 
 #: src/Admin/FaqRepeater.php:51
 msgid ""
-"Drag is not required, questions render in the order listed. Leave a row blank"
-" to remove it on save. Answers accept basic HTML (links, lists, bold)."
+"Drag is not required, questions render in the order listed. Leave a row "
+"blank to remove it on save. Answers accept basic HTML (links, lists, bold)."
 msgstr ""
 "Ziehen ist nicht erforderlich, die Fragen werden in der angegebenen "
 "Reihenfolge angezeigt. Lass eine Zeile leer, um sie beim Speichern zu "
@@ -154,8 +154,9 @@ msgstr "Beantworte Käuferfragen direkt auf der Produktseite"
 
 #: src/Admin/Settings.php:103
 msgid ""
-"Add FAQs to a product in its \"FAQs\" data tab. They render as an accessible,"
-" keyboard-friendly accordion in a \"FAQs\" tab on the product page."
+"Add FAQs to a product in its \"FAQs\" data tab. They render as an "
+"accessible, keyboard-friendly accordion in a \"FAQs\" tab on the product "
+"page."
 msgstr ""
 "Füge einem Produkt im Daten-Tab „FAQs“ Fragen und Antworten hinzu. Sie "
 "erscheinen auf der Produktseite als barrierefreies, tastaturfreundliches "
@@ -168,8 +169,8 @@ msgstr "Anzeige"
 #: src/Admin/Settings.php:114
 msgid ""
 "Control whether the FAQ tab appears on product pages and what it is called. "
-"With FAQs enabled, any product that has FAQ items gets the tab automatically,"
-" no per-product setup beyond authoring the questions."
+"With FAQs enabled, any product that has FAQ items gets the tab "
+"automatically, no per-product setup beyond authoring the questions."
 msgstr ""
 "Steuere, ob der FAQ-Tab auf Produktseiten erscheint und wie er heißt. Wenn "
 "FAQs aktiviert sind, erhält jedes Produkt mit FAQ-Einträgen den Tab "
@@ -216,6 +217,12 @@ msgstr "Beschreibung"
 #: src/Admin/Settings.php:166
 msgid "Reviews"
 msgstr "Rezensionen"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:270
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Demnächst"

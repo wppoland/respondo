@@ -129,6 +129,12 @@ in `answers_db_version`). Nothing is sent off-site, and the plugin sends no emai
 
 Respondo is fully translatable and ships the `respondo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Respondo stores its settings and the FAQ text you write per product in your WordPress database; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/respondo/privacy/](https://plogins.com/respondo/privacy/)
+
 == Changelog ==
 
 = 1.1.10 =
